@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Mini Apps - Демонстрация шаблонов</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Telegram Mini Apps</h1>
+            <p>Демонстрация шаблонов для бизнеса</p>
+        </header>
+
+        <main id="main-content">
+            <!-- Welcome Screen -->
+            <section id="welcome-screen" class="screen active">
+                <div class="logo">
+                    <div class="tg-icon">🤖</div>
+                </div>
+                
+                <h2>Добро пожаловать!</h2>
+                <p>Выберите сферу вашего бизнеса, чтобы посмотреть соответствующий шаблон Telegram Mini App.</p>
+                
+                <div class="business-categories">
+                    <button class="category-btn" data-category="restaurant">
+                        <span class="icon">🍽️</span>
+                        <span class="name">Ресторанный бизнес</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="retail">
+                        <span class="icon">🛍️</span>
+                        <span class="name">Розничная торговля</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="services">
+                        <span class="icon">🔧</span>
+                        <span class="name">Услуги</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="education">
+                        <span class="icon">🎓</span>
+                        <span class="name">Образование</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="healthcare">
+                        <span class="icon">🏥</span>
+                        <span class="name">Медицина</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="finance">
+                        <span class="icon">💰</span>
+                        <span class="name">Финансы</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Phone Request Screen -->
+            <section id="phone-screen" class="screen">
+                <div class="logo">
+                    <div class="tg-icon">📱</div>
+                </div>
+                
+                <h2>Оставьте контакт</h2>
+                <p>Чтобы получить доступ к демо-версии шаблона, оставьте свой номер телефона. Мы свяжемся с вами для обсуждения деталей внедрения.</p>
+                
+                <form id="phone-form">
+                    <input type="tel" id="phone-input" placeholder="+7 (XXX) XXX-XX-XX" required>
+                    <button type="submit">Отправить номер</button>
+                </form>
+                
+                <button id="back-to-welcome" class="secondary-btn">Назад</button>
+            </section>
+
+            <!-- Template Preview Screen -->
+            <section id="template-screen" class="screen">
+                <div class="logo">
+                    <div class="tg-icon">🚀</div>
+                </div>
+                
+                <h2 id="template-title">Шаблон</h2>
+                <p id="template-description">Здесь будет отображаться выбранный шаблон.</p>
+                
+                <div id="template-container">
+                    <!-- Template content will be loaded here -->
+                </div>
+                
+                <button id="back-to-categories" class="secondary-btn">К выбору сферы</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
